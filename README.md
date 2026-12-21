@@ -6,7 +6,7 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fahim%20Sahib-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-fahimsahib-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/fahimsahib/)
 [![Email](https://img.shields.io/badge/Email-fahim.sahib%40innowisesolutions.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fahim.sahib@innowisesolutions.com)
 [![Innowise](https://img.shields.io/badge/Innowise%20Solutions-AWS%20Partner-652D90?style=for-the-badge)](https://www.innowisesolutions.com)
 
