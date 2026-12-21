@@ -7,7 +7,7 @@
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-fahimsahib-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/fahimsahib/)
-[![Email](https://img.shields.io/badge/Email-fahim.sahib%40innowisesolutions.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fahim.sahib@innowisesolutions.com)
+[![Email](https://img.shields.io/badge/Email-fahim.sahib%40innowisesolutions.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fahim_sahib@hotmail.com)
 [![Innowise](https://img.shields.io/badge/Innowise%20Solutions-AWS%20Partner-652D90?style=for-the-badge)](https://www.innowisesolutions.com)
 
 <img src="https://komarev.com/ghpvc/?username=fahimsahib19&base=100&color=652d90&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
